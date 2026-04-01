@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../../Desktop/Lab2Ryan/Lab2Ryan.srcs/sources_1/new/p1.v" \
+"../../../../../Desktop/Lab2Ryan/Lab2Ryan.srcs/sim_1/new/p1_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

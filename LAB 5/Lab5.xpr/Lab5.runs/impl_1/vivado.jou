@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Nov 19 17:47:00 2025
+# Process ID         : 7148
+# Current directory  : C:/Users/raclar17/Lab5/Lab5.runs/impl_1
+# Command line       : vivado.exe -log fpga_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source fpga_top.tcl -notrace
+# Log file           : C:/Users/raclar17/Lab5/Lab5.runs/impl_1/fpga_top.vdi
+# Journal file       : C:/Users/raclar17/Lab5/Lab5.runs/impl_1\vivado.jou
+# Running On         : EN4230804-215
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 2112 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 34033 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36180 MB
+# Available Virtual  : 20085 MB
+#-----------------------------------------------------------
+source fpga_top.tcl -notrace

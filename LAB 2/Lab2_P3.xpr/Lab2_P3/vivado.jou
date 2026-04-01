@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Sep 25 14:29:22 2025
+# Process ID         : 10024
+# Current directory  : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent16392
+# Log file           : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : EN4230766-215
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 2112 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 34033 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36180 MB
+# Available Virtual  : 25892 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/raclar17/Lab2_P3/Lab2_P3.xpr
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/raclar17/Desktop/Lab2Ryan/Lab2Ryan.srcs/sources_1/new/p2a.v
+update_compile_order -fileset sources_1
+launch_simulation
+source p3_tb.tcl
+close_sim
+archive_project C:/Users/raclar17/Desktop/Lab2_P3.xpr.zip -temp_dir C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-10024-EN4230766-215 -force -include_local_ip_cache -include_config_settings
+launch_simulation
+source p3_tb.tcl
+archive_project C:/Users/raclar17/Desktop/Lab2_P3.xpr.zip -temp_dir C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-10024-EN4230766-215 -force -include_local_ip_cache -include_config_settings

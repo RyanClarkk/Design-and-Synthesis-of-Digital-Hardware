@@ -1,0 +1,19 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" -d "SIM" \
+"../../../../part 4.srcs/sources_1/new/defs.vh" \
+"../../../../part 4.srcs/sources_1/new/tick_gen.v" \
+"../../../../part 4.srcs/sources_1/new/edge_pulser.v" \
+"../../../../part 4.srcs/sources_1/new/accumulator_rca.v" \
+"../../../../part 4.srcs/sources_1/new/controller.v" \
+"../../../../part 4.srcs/sources_1/new/bin2bcd_dd.v" \
+"../../../../part 4.srcs/sources_1/new/sseg_decoder.v" \
+"../../../../part 4.srcs/sources_1/new/sseg_mux4.v" \
+"../../../../part 4.srcs/sources_1/new/top_parking_meter.v" \
+"../../../../part 4.srcs/sources_1/new/debouncer.v" \
+"../../../../part 4.srcs/sim_1/new/tb_top_pm_min.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

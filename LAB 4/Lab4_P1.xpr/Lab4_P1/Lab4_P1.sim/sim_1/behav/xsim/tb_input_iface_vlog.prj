@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../Lab4_P1.srcs/sources_1/new/debouncer.v" \
+"../../../../Lab4_P1.srcs/sources_1/new/edge_detect.v" \
+"../../../../Lab4_P1.srcs/sources_1/new/input_iface.v" \
+"../../../../Lab4_P1.srcs/sim_1/new/tb_input_iface.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

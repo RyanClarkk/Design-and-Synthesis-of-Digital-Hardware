@@ -1,0 +1,57 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Oct 29 19:08:50 2025
+# Process ID         : 12840
+# Current directory  : C:/Users/raclar17/Desktop
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent13776
+# Log file           : C:/Users/raclar17/Desktop/vivado.log
+# Journal file       : C:/Users/raclar17/Desktop\vivado.jou
+# Running On         : EN4230776-215
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 2112 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 34033 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36180 MB
+# Available Virtual  : 19178 MB
+#-----------------------------------------------------------
+start_gui
+xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
+set_param board.repoPaths {C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/2025.1/xhub/board_store/xilinx_board_store}
+xhub::install [xhub::get_xitems digilentinc.com:xilinx_board_store:nexys-a7-100t:1.3]
+create_project part2 C:/Users/raclar17/part2 -part xc7a100tcsg324-1
+set_property board_part digilentinc.com:nexys-a7-100t:part0:1.3 [current_project]
+set_property platform.extensible true [current_project]
+file mkdir C:/Users/raclar17/part2/part2.srcs/sources_1/new
+close [ open C:/Users/raclar17/part2/part2.srcs/sources_1/new/controller.v w ]
+add_files C:/Users/raclar17/part2/part2.srcs/sources_1/new/controller.v
+close [ open C:/Users/raclar17/part2/part2.srcs/sources_1/new/accumulator_rca.v w ]
+add_files C:/Users/raclar17/part2/part2.srcs/sources_1/new/accumulator_rca.v
+update_compile_order -fileset sources_1
+file mkdir C:/Users/raclar17/part2/part2.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_part2_integrated.sv w ]
+add_files -fileset sim_1 C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_part2_integrated.sv
+set_property file_type Verilog [get_files  C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_part2_integrated.sv]
+close [ open C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_accumulator.sv w ]
+add_files -fileset sim_1 C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_accumulator.sv
+set_property file_type Verilog [get_files  C:/Users/raclar17/part2/part2.srcs/sim_1/new/tb_accumulator.sv]
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_part2_integrated [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_part2_integrated.tcl
+archive_project C:/Users/raclar17/part2.xpr.zip -temp_dir C:/Users/raclar17/Desktop/.Xil/Vivado-12840-EN4230776-215 -force -include_local_ip_cache -include_config_settings
+archive_project C:/Users/raclar17/part2.xpr.zip -temp_dir C:/Users/raclar17/Desktop -force -include_local_ip_cache -include_config_settings

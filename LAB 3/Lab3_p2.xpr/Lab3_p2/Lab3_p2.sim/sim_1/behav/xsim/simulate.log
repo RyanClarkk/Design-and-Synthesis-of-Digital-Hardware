@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+===== Traffic Controller Testbench Starting =====
+Time	Reset	Maint	Ga Ya Ra Gb Yb Gw Rw
+0ns	1	0	x  x  x  x  x  xx
+20ns	0	0	x  x  x  x  x  xx
+25ns	0	0	1  0  0  0  0  01
+420ns	0	1	1  0  0  0  0  01
+425ns	0	1	0  0  0  0  0  00
+620ns	0	0	0  0  0  0  0  00
+625ns	0	0	1  0  0  0  0  01

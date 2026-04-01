@@ -1,0 +1,81 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sat Nov  1 11:08:47 2025
+# Process ID         : 14264
+# Current directory  : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent14684
+# Log file           : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : EN4230776-215
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 2112 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 34033 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36180 MB
+# Available Virtual  : 24201 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/raclar17/Desktop/part 4/part 4.xpr}
+set_property source_mgmt_mode None [current_project]
+close [ open {C:/Users/raclar17/Desktop/part 4/part 4.srcs/sources_1/new/top_parking_meter.v} w ]
+add_files {{C:/Users/raclar17/Desktop/part 4/part 4.srcs/sources_1/new/top_parking_meter.v}}
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top top_parking_meter [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode None [current_project]
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+file mkdir C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new
+file mkdir {C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new}
+close [ open {C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new/tb_top_pm_min.sv} w ]
+add_files -fileset sim_1 {{C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new/tb_top_pm_min.sv}}
+set_property file_type Verilog [get_files  {{C:/Users/raclar17/Desktop/part 4/part 4.srcs/sim_1/new/tb_top_pm_min.sv}}]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top top_parking_meter [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode None [current_project]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_top_pm_min [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode None [current_project]
+launch_simulation
+close [ open {C:/Users/raclar17/Desktop/part 4/part 4.srcs/sources_1/new/debouncer.v} w ]
+add_files {{C:/Users/raclar17/Desktop/part 4/part 4.srcs/sources_1/new/debouncer.v}}
+launch_simulation
+source tb_top_pm_min.tcl
+close_sim
+launch_simulation
+source tb_top_pm_min.tcl
+set_property verilog_define SIM [get_filesets sim_1]
+close_sim
+launch_simulation
+source tb_top_pm_min.tcl
+run 10 ms
+close_sim
+launch_simulation
+source tb_top_pm_min.tcl
+run 10 ms
+run 10 ms
+close_sim
+launch_simulation
+source tb_top_pm_min.tcl
+restart
+run 10 ms
+save_project_as part4lab4 C:/Users/raclar17/Desktop/part4lab4 -force
+archive_project C:/Users/raclar17/Desktop/part4lab4.xpr.zip -temp_dir C:/Users/raclar17/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-14264-EN4230776-215 -force -include_local_ip_cache -include_config_settings
